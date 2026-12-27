@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://esqueletonbxapp.netlify.app/sitemap.xml
+Sitemap: https://esqueletonbx.github.io/sitemap.xml

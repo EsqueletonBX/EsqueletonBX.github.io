@@ -2,17 +2,17 @@
 
 Programas gratis para Windows 10 y 11 (64 bits), en español e inglés y sin publicidad, para usar en lugar de los que ya vienen instalados.
 
-**Página:** https://esqueletonbxapp.netlify.app/
+**Página:** https://esqueletonbx.github.io/
 
 ![Los programas](img/portada-4.png)
 
 | | Programa | En lugar | Última versión | Versiones |
 |---|---|---|---|---|
-| <img src="img/calculadora.png" width="40" alt=""> | [Calculadora Moderna](https://esqueletonbxapp.netlify.app/calculadora.html) | de la Calculadora de Windows | [**Descargar**](https://github.com/EsqueletonBX/Calculadora-Moderna/releases/latest/download/CalculadoraModerna-Instalador.exe) | [Todas](https://github.com/EsqueletonBX/Calculadora-Moderna/releases) |
-| <img src="img/bloc.png" width="40" alt=""> | [Bloc Moderno](https://esqueletonbxapp.netlify.app/bloc-de-notas.html) | del Bloc de notas de Windows | [**Descargar**](https://github.com/EsqueletonBX/Bloc-Moderno/releases/latest/download/BlocModerno-Instalador.exe) | [Todas](https://github.com/EsqueletonBX/Bloc-Moderno/releases) |
-| <img src="img/grabadora.png" width="40" alt=""> | [Grabadora Moderna](https://esqueletonbxapp.netlify.app/grabadora-de-sonido.html) | de la Grabadora de sonidos de Windows | [**Descargar**](https://github.com/EsqueletonBX/Grabadora-Moderna/releases/latest/download/GrabadoraModerna-Instalador.exe) | [Todas](https://github.com/EsqueletonBX/Grabadora-Moderna/releases) |
-| <img src="img/ejecutar.png" width="40" alt=""> | [Ejecutar Moderno](https://esqueletonbxapp.netlify.app/ejecutar.html) | del Ejecutar de Windows | [**Descargar**](https://github.com/EsqueletonBX/Ejecutar-Moderno/releases/latest/download/EjecutarModerno-Instalador.exe) | [Todas](https://github.com/EsqueletonBX/Ejecutar-Moderno/releases) |
-| <img src="img/reloj-icono.png" width="40" alt=""> | [Reloj Moderno](https://esqueletonbxapp.netlify.app/reloj.html) | del Reloj de Windows | [**Descargar**](https://github.com/EsqueletonBX/Reloj-Moderno/releases/latest/download/RelojModerno-Instalador.exe) | [Todas](https://github.com/EsqueletonBX/Reloj-Moderno/releases) |
+| <img src="img/calculadora.png" width="40" alt=""> | [Calculadora Moderna](https://esqueletonbx.github.io/calculadora.html) | de la Calculadora de Windows | [**Descargar**](https://github.com/EsqueletonBX/Calculadora-Moderna/releases/latest/download/CalculadoraModerna-Instalador.exe) | [Todas](https://github.com/EsqueletonBX/Calculadora-Moderna/releases) |
+| <img src="img/bloc.png" width="40" alt=""> | [Bloc Moderno](https://esqueletonbx.github.io/bloc-de-notas.html) | del Bloc de notas de Windows | [**Descargar**](https://github.com/EsqueletonBX/Bloc-Moderno/releases/latest/download/BlocModerno-Instalador.exe) | [Todas](https://github.com/EsqueletonBX/Bloc-Moderno/releases) |
+| <img src="img/grabadora.png" width="40" alt=""> | [Grabadora Moderna](https://esqueletonbx.github.io/grabadora-de-sonido.html) | de la Grabadora de sonidos de Windows | [**Descargar**](https://github.com/EsqueletonBX/Grabadora-Moderna/releases/latest/download/GrabadoraModerna-Instalador.exe) | [Todas](https://github.com/EsqueletonBX/Grabadora-Moderna/releases) |
+| <img src="img/ejecutar.png" width="40" alt=""> | [Ejecutar Moderno](https://esqueletonbx.github.io/ejecutar.html) | del Ejecutar de Windows | [**Descargar**](https://github.com/EsqueletonBX/Ejecutar-Moderno/releases/latest/download/EjecutarModerno-Instalador.exe) | [Todas](https://github.com/EsqueletonBX/Ejecutar-Moderno/releases) |
+| <img src="img/reloj-icono.png" width="40" alt=""> | [Reloj Moderno](https://esqueletonbx.github.io/reloj.html) | del Reloj de Windows | [**Descargar**](https://github.com/EsqueletonBX/Reloj-Moderno/releases/latest/download/RelojModerno-Instalador.exe) | [Todas](https://github.com/EsqueletonBX/Reloj-Moderno/releases) |
 
 ## Calculadora Moderna
 

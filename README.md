@@ -4,17 +4,18 @@ Programas gratis para Windows 10 y 11 (64 bits), en español e inglés y sin pub
 
 **Página:** https://esqueletonbx.github.io/
 
-![Los programas](img/portada-4.png)
+![Los programas](img/portada.png)
 
 | | Programa | En lugar | Última versión | Versiones |
 |---|---|---|---|---|
-| <img src="img/calculadora.png" width="40" alt=""> | [Calculadora Moderna](https://esqueletonbx.github.io/calculadora.html) | de la Calculadora de Windows | [**Descargar**](https://github.com/EsqueletonBX/Calculadora-Moderna/releases/latest/download/CalculadoraModerna-Instalador.exe) | [Todas](https://github.com/EsqueletonBX/Calculadora-Moderna/releases) |
-| <img src="img/bloc.png" width="40" alt=""> | [Bloc Moderno](https://esqueletonbx.github.io/bloc-de-notas.html) | del Bloc de notas de Windows | [**Descargar**](https://github.com/EsqueletonBX/Bloc-Moderno/releases/latest/download/BlocModerno-Instalador.exe) | [Todas](https://github.com/EsqueletonBX/Bloc-Moderno/releases) |
-| <img src="img/grabadora.png" width="40" alt=""> | [Grabadora Moderna](https://esqueletonbx.github.io/grabadora-de-sonido.html) | de la Grabadora de sonidos de Windows | [**Descargar**](https://github.com/EsqueletonBX/Grabadora-Moderna/releases/latest/download/GrabadoraModerna-Instalador.exe) | [Todas](https://github.com/EsqueletonBX/Grabadora-Moderna/releases) |
-| <img src="img/ejecutar.png" width="40" alt=""> | [Ejecutar Moderno](https://esqueletonbx.github.io/ejecutar.html) | del Ejecutar de Windows | [**Descargar**](https://github.com/EsqueletonBX/Ejecutar-Moderno/releases/latest/download/EjecutarModerno-Instalador.exe) | [Todas](https://github.com/EsqueletonBX/Ejecutar-Moderno/releases) |
-| <img src="img/reloj-icono.png" width="40" alt=""> | [Reloj Moderno](https://esqueletonbx.github.io/reloj.html) | del Reloj de Windows | [**Descargar**](https://github.com/EsqueletonBX/Reloj-Moderno/releases/latest/download/RelojModerno-Instalador.exe) | [Todas](https://github.com/EsqueletonBX/Reloj-Moderno/releases) |
+| <img src="img/calculadora.png" width="40" alt=""> | [Calculadora BX](https://esqueletonbx.github.io/calculadora.html) | de la Calculadora de Windows | [**Descargar**](https://github.com/EsqueletonBX/Calculadora-BX/releases/latest/download/CalculadoraBX-Instalador.exe) | [Todas](https://github.com/EsqueletonBX/Calculadora-BX/releases) |
+| <img src="img/bloc.png" width="40" alt=""> | [Bloc BX](https://esqueletonbx.github.io/bloc-de-notas.html) | del Bloc de notas de Windows | [**Descargar**](https://github.com/EsqueletonBX/Bloc-BX/releases/latest/download/BlocBX-Instalador.exe) | [Todas](https://github.com/EsqueletonBX/Bloc-BX/releases) |
+| <img src="img/grabadora.png" width="40" alt=""> | [Grabadora BX](https://esqueletonbx.github.io/grabadora-de-sonido.html) | de la Grabadora de sonidos de Windows | [**Descargar**](https://github.com/EsqueletonBX/Grabadora-BX/releases/latest/download/GrabadoraBX-Instalador.exe) | [Todas](https://github.com/EsqueletonBX/Grabadora-BX/releases) |
+| <img src="img/ejecutar.png" width="40" alt=""> | [Ejecutar BX](https://esqueletonbx.github.io/ejecutar.html) | del Ejecutar de Windows | [**Descargar**](https://github.com/EsqueletonBX/Ejecutar-BX/releases/latest/download/EjecutarBX-Instalador.exe) | [Todas](https://github.com/EsqueletonBX/Ejecutar-BX/releases) |
+| <img src="img/reloj-icono.png" width="40" alt=""> | [Reloj BX](https://esqueletonbx.github.io/reloj.html) | del Reloj de Windows | [**Descargar**](https://github.com/EsqueletonBX/Reloj-BX/releases/latest/download/RelojBX-Instalador.exe) | [Todas](https://github.com/EsqueletonBX/Reloj-BX/releases) |
+| <img src="img/reproductor.png" width="40" alt=""> | [Reproductor BX](https://esqueletonbx.github.io/reproductor.html) | del Reproductor multimedia de Windows | [**Descargar**](https://github.com/EsqueletonBX/Reproductor-BX/releases/latest/download/ReproductorBX-Instalador.exe) | [Todas](https://github.com/EsqueletonBX/Reproductor-BX/releases) |
 
-## Calculadora Moderna
+## Calculadora BX
 
 Quince secciones en una sola ventana: desde la cuenta rápida hasta gráficas, matrices y préstamos.
 
@@ -25,7 +26,7 @@ Quince secciones en una sola ventana: desde la cuenta rápida hasta gráficas, m
 - **Para programar.** Binario, octal, decimal y hexadecimal, con los bits a la vista.
 - **Conversor y fechas.** Unidades, días entre fechas, edad, números romanos y más.
 
-## Bloc Moderno
+## Bloc BX
 
 Pestañas, formato, tablas y versiones anteriores, con la rapidez de un bloc de notas.
 
@@ -39,7 +40,7 @@ Pestañas, formato, tablas y versiones anteriores, con la rapidez de un bloc de 
 - **Plantillas.** Empezá una nota desde una lista de compras, de tareas, un acta de reunión o un diario. También podés guardar las tuyas.
 - **Vista previa e impresión.** Mirá las hojas antes de imprimir, con zoom, y elegí papel, orientación, márgenes y si va el nombre o el número de página.
 
-## Grabadora Moderna
+## Grabadora BX
 
 Con onda en vivo, marcas y recorte, sin tener que abrir otro programa para editar.
 
@@ -50,7 +51,7 @@ Con onda en vivo, marcas y recorte, sin tener que abrir otro programa para edita
 - **Si se corta la luz.** La grabación se recupera la próxima vez que lo abrís.
 - **Desde cualquier programa.** Con Ctrl+Alt+G empieza y termina de grabar, aunque esté minimizada.
 
-## Ejecutar Moderno
+## Ejecutar BX
 
 Sugiere mientras escribís, abre varias cosas con una sola palabra y busca en internet lo que no es un comando.
 
@@ -61,7 +62,7 @@ Sugiere mientras escribís, abre varias cosas con una sola palabra y busca en in
 - **Buscar en internet.** Si lo que escribís no es un comando, lo busca en Google, Bing o DuckDuckGo.
 - **Íconos y ubicación.** Cada sugerencia muestra el ícono del programa, y con clic derecho abrís la carpeta donde está.
 
-## Reloj Moderno
+## Reloj BX
 
 Sigue junto a la hora de Windows con la ventana cerrada, así las alarmas suenan igual.
 
@@ -71,6 +72,17 @@ Sigue junto a la hora de Windows con la ventana cerrada, así las alarmas suenan
 - **Cronómetro y reloj mundial.** Vueltas con la más rápida y la más lenta, y unas 90 ciudades con su diferencia horaria.
 - **Enfoque.** Bloques de foco con descansos cortos y largos, y la cuenta de los que hiciste en el día.
 - **Ventanita y atajos.** Un temporizador o el enfoque en una ventanita que queda arriba de todo, y atajos de teclado que elegís vos.
+
+## Reproductor BX
+
+Usa el motor de reproducción que ya trae Windows, así que abre los mismos formatos sin instalar nada más.
+
+- **Biblioteca de música.** Canciones, álbumes y artistas, armados con tus carpetas. Lee el título, el artista, el álbum y la carátula que trae cada archivo.
+- **Biblioteca de videos.** Tus videos con su miniatura y su duración. Se ven dentro de la ventana o en pantalla completa.
+- **Cola de reproducción.** Reproducir a continuación, agregar al final, quitar y guardar la cola como lista.
+- **Listas de reproducción.** Se guardan como .m3u8, así las abre cualquier otro reproductor.
+- **Controles.** Orden aleatorio, repetir todo o una, velocidad de 0,5x a 2x, atrasar y adelantar, volumen y las teclas multimedia del teclado.
+- **Sigue donde quedó.** Al abrirlo, deja lista la última que sonaba en el mismo punto.
 
 ## Preguntas frecuentes
 
@@ -88,11 +100,11 @@ Cada vez que los abrís se fijan si hay una versión nueva y te avisan. La insta
 
 **¿Qué datos envían?**
 
-Ninguno tuyo. Solo se conectan para ver si hay una versión nueva y, en la calculadora, para traer las cotizaciones. En el Bloc Moderno, si usás el lápiz de las herramientas de escritura, el texto que elegís se manda a una IA gratis (Pollinations) o, si pusiste tu clave, a Google Gemini. Si no responden, se abre en Copilot o ChatGPT, en tu navegador. Eso pasa solo cuando lo pedís, y en el plan gratis esos servicios pueden usar el texto para mejorar sus modelos.
+Ninguno tuyo. Solo se conectan para ver si hay una versión nueva y, en la calculadora, para traer las cotizaciones. En el Bloc BX, si usás el lápiz de las herramientas de escritura, el texto que elegís se manda a una IA gratis (Pollinations) o, si pusiste tu clave, a Google Gemini. Si no responden, se abre en Copilot o ChatGPT, en tu navegador. Eso pasa solo cuando lo pedís, y en el plan gratis esos servicios pueden usar el texto para mejorar sus modelos.
 
 **¿Cuánta memoria usan?**
 
-Depende de lo que estés haciendo. Medido en una PC con un Intel N95: la Calculadora Moderna usa de 7 a 20 MB, el Bloc Moderno de 3 a 18 MB, la Grabadora Moderna de 1 a 18 MB, Ejecutar Moderno de 2 a 15 MB y el Reloj Moderno de 1 a 17 MB. Los números más bajos son con el programa quieto o minimizado. Los más altos son mientras usás Ajustes, que bajan solos unos segundos después de salir de ahí. Con archivos grandes o grabando, pueden usar algo más. En la misma PC, los programas que vienen instalados en Windows usaban bastante más: la Calculadora unos 37 MB, el Bloc de notas unos 78 MB, la Grabadora de sonidos unos 53 MB y el Reloj de 51 a 151 MB, según cuánto se usara.
+Depende de lo que estés haciendo. Medido en una PC con un Intel N95: la Calculadora BX usa de 7 a 20 MB, el Bloc BX de 3 a 18 MB, la Grabadora BX de 1 a 18 MB, Ejecutar BX de 2 a 15 MB y el Reloj BX de 1 a 17 MB. Los números más bajos son con el programa quieto o minimizado. Los más altos son mientras usás Ajustes, que bajan solos unos segundos después de salir de ahí. Con archivos grandes o grabando, pueden usar algo más. En la misma PC, los programas que vienen instalados en Windows usaban bastante más: la Calculadora unos 37 MB, el Bloc de notas unos 78 MB, la Grabadora de sonidos unos 53 MB y el Reloj de 51 a 151 MB, según cuánto se usara.
 
 **¿Qué necesito para usarlos?**
 

@@ -49,7 +49,7 @@ nav a:hover{color:var(--tinta);border-color:var(--borde)}nav a[aria-current]{col
 .nota{padding:24px var(--lado);color:var(--tinta3)}
 /* bloques de cada programa */
 .cuenta{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,80px);align-items:center;padding:clamp(56px,7vw,104px) var(--lado)}
-.cuenta h2,.preguntas h2,.hace h2,.otros h2{font-size:clamp(1.75rem,3vw,2.625rem)}
+.cuenta h2,.preguntas h2,.hace h2,.otros h2,.opiniones h2{font-size:clamp(1.75rem,3vw,2.625rem)}
 .cuenta .texto>p{margin-top:16px;color:var(--tinta2)}
 .cuenta ul{list-style:none;margin:28px 0 0;padding:0;display:grid;gap:12px}
 .cuenta li{position:relative;background:var(--vidrio);border:1px solid var(--borde);border-radius:16px;padding:16px 20px 16px 40px;color:var(--tinta2)}
@@ -80,5 +80,6 @@ nav a:hover{color:var(--tinta);border-color:var(--borde)}nav a[aria-current]{col
 .otros b{display:block;font-weight:600;font-size:1.1875rem;color:var(--tinta)}.otros a:hover b{text-decoration:underline}
 footer{border-top:1px solid var(--borde);background:#121214;color:var(--tinta2);padding:36px var(--lado);font-size:.9375rem}footer p+p{margin-top:8px;color:var(--tinta3)}
 .temas{margin:0}.temas figcaption{display:grid;grid-template-columns:29% 31% 40%;margin-top:20px;font-weight:500;text-align:center;color:var(--tinta2)}
-@media(max-width:820px){.tres article,.tres article:nth-child(n+4),.tres article:last-child{grid-column:auto}.tres,.cuenta,.tapa,.preguntas,.hace dl,.otros ul{grid-template-columns:minmax(0,1fr)}.asoma{height:190px;margin-top:28px}.asoma img{width:130%}}
+@media(max-width:820px){.tres article,.tres article:nth-child(n+4),.tres article:last-child{grid-column:auto}.tres,.cuenta,.tapa,.preguntas,.opiniones,.hace dl,.otros ul{grid-template-columns:minmax(0,1fr)}.asoma{height:190px;margin-top:28px}.asoma img{width:130%}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.opiniones{padding:clamp(48px,6vw,88px) var(--lado);display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:24px 64px;border-top:1px solid var(--borde)}.opiniones h2{margin:0}.opiniones p{margin:0 0 20px;color:var(--tinta2);max-width:62ch}.giscus{min-height:160px}

@@ -1,13 +1,13 @@
 @font-face{font-family:Rubik;src:url(img/rubik.woff2) format("woff2");font-weight:300 900;font-display:swap}
 :root{--fondo:#18181b;--tinta:#f3f3f5;--tinta2:#b0b0b8;--tinta3:#8a8a94;--vidrio:rgb(255 255 255/.055);--borde:rgb(255 255 255/.11);--gris:#5c5c64;
---calc:#78bee8;--bloc:#60d0ff;--grab:#ec494e;--ejec:#70d562;--reloj:#9c74fc;--repro:#f88b40;--lado:clamp(20px,5vw,72px)}
+--calc:#78bee8;--bloc:#60d0ff;--grab:#ec494e;--ejec:#70d562;--reloj:#9c74fc;--repro:#f88b40;--tiempo:#f0b33b;--lado:clamp(20px,5vw,72px)}
 *{box-sizing:border-box}
 html{color-scheme:dark;scroll-behavior:smooth;background:var(--fondo)}
 body{margin:0;background:var(--fondo);color:var(--tinta);font:400 1.0625rem/1.6 Rubik,"Segoe UI",sans-serif;overflow-x:hidden}
 h1,h2{line-height:1.1;font-weight:600;letter-spacing:-.02em;margin:0;text-wrap:balance}
 p{margin:0}a{color:inherit;text-underline-offset:.18em}img{display:block;max-width:100%;height:auto}
 :focus-visible{outline:3px solid var(--tinta);outline-offset:3px;border-radius:4px}
-.calc{--c:var(--calc)}.bloc{--c:var(--bloc)}.grab{--c:var(--grab)}.ejec{--c:var(--ejec)}.reloj{--c:var(--reloj)}.repro{--c:var(--repro)}
+.calc{--c:var(--calc)}.bloc{--c:var(--bloc)}.grab{--c:var(--grab)}.ejec{--c:var(--ejec)}.reloj{--c:var(--reloj)}.repro{--c:var(--repro)}.tiempo{--c:var(--tiempo)}
 .estilo{--c:#c7c7d1}
 /* manchas de color difusas detrás de cada bloque, como un acrílico sobre el escritorio */
 .inicio,.cuenta,.tapa,.hace{position:relative;isolation:isolate}
@@ -84,3 +84,6 @@ footer{border-top:1px solid var(--borde);background:#121214;color:var(--tinta2);
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 .opiniones{padding:clamp(48px,6vw,88px) var(--lado);display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:24px 64px;border-top:1px solid var(--borde)}.opiniones h2{margin:0}.opiniones p{margin:0 0 20px;color:var(--tinta2);max-width:62ch}.giscus{min-height:160px;max-height:min(680px,72vh);overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;padding:4px 16px 4px 2px;scrollbar-width:thin;scrollbar-color:var(--gris) transparent}.giscus>.giscus-frame{display:block;width:calc(100% - 4px)!important;margin:0 2px}
 .tapa p+.baja{margin-top:28px}
+
+.tres article:nth-child(3n+1):last-child{grid-column:2}
+@media(max-width:1180px){.tres article:nth-child(3n+1):last-child{grid-column:auto}}

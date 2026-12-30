@@ -14,6 +14,7 @@ Programas gratis para Windows 10 y 11 (64 bits), en español e inglés y sin pub
 | <img src="img/ejecutar.png" width="40" alt=""> | [Ejecutar BX](https://esqueletonbx.github.io/ejecutar.html) | del Ejecutar de Windows | [**Descargar**](https://github.com/EsqueletonBX/Ejecutar-BX/releases/latest/download/EjecutarBX-Instalador.exe) | [Todas](https://github.com/EsqueletonBX/Ejecutar-BX/releases) |
 | <img src="img/reloj-icono.png" width="40" alt=""> | [Reloj BX](https://esqueletonbx.github.io/reloj.html) | del Reloj de Windows | [**Descargar**](https://github.com/EsqueletonBX/Reloj-BX/releases/latest/download/RelojBX-Instalador.exe) | [Todas](https://github.com/EsqueletonBX/Reloj-BX/releases) |
 | <img src="img/reproductor.png" width="40" alt=""> | [Reproductor BX](https://esqueletonbx.github.io/reproductor.html) | del Reproductor multimedia de Windows | [**Descargar**](https://github.com/EsqueletonBX/Reproductor-BX/releases/latest/download/ReproductorBX-Instalador.exe) | [Todas](https://github.com/EsqueletonBX/Reproductor-BX/releases) |
+| <img src="img/tiempo.png" width="40" alt=""> | [Tiempo BX](https://esqueletonbx.github.io/tiempo.html) | de El Tiempo de Windows | [**Descargar**](https://github.com/EsqueletonBX/Tiempo-BX/releases/latest/download/TiempoBX-Instalador.exe) | [Todas](https://github.com/EsqueletonBX/Tiempo-BX/releases) |
 
 ## Calculadora BX
 
@@ -83,6 +84,15 @@ Usa el motor de reproducción que ya trae Windows, así que abre los mismos form
 - **Listas de reproducción.** Se guardan como .m3u8, así las abre cualquier otro reproductor.
 - **Controles.** Orden aleatorio, repetir todo o una, velocidad de 0,5x a 2x, atrasar y adelantar, volumen y las teclas multimedia del teclado.
 - **Sigue donde quedó.** Al abrirlo, deja lista la última que sonaba en el mismo punto.
+
+## Tiempo BX
+
+El pronóstico de 16 días con datos de Open-Meteo, gratis y sin cuenta, y la temperatura junto a la hora.
+
+- **Gráficos por hora.** Temperatura, lluvia (probabilidad y milímetros), viento con ráfagas, humedad y presión.
+- **Cada día en detalle.** Sus horas, la lluvia, el viento, el sol, las horas de sol y la humedad.
+- **Calidad del aire.** Índice europeo y de EE. UU., contaminantes y polen (donde Open-Meteo tiene datos).
+- **Avisos de lluvia.** Por ejemplo: «Va a llover hoy a las 17:30», también con la ventana cerrada.
 
 ## Preguntas frecuentes
 

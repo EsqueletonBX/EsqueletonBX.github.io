@@ -114,7 +114,7 @@ Ninguno tuyo. Solo se conectan para ver si hay una versión nueva y, en la calcu
 
 **¿Cuánta memoria usan?**
 
-Depende de lo que estés haciendo. Medido en una PC con un Intel N95: la Calculadora BX usa de 7 a 20 MB, el Bloc BX de 3 a 18 MB, la Grabadora BX de 1 a 18 MB, Ejecutar BX de 2 a 15 MB, el Reloj BX de 1 a 17 MB, el Reproductor BX de 12 a 31 MB y el Tiempo BX de 15 a 32 MB. Los números más bajos son con el programa quieto o minimizado. Los más altos son mientras usás Ajustes, que bajan solos unos segundos después de salir de ahí. Con archivos grandes o grabando, pueden usar algo más. En la misma PC, los programas que vienen instalados en Windows usaban bastante más: la Calculadora unos 37 MB, el Bloc de notas unos 78 MB, la Grabadora de sonidos unos 53 MB, el Reloj de 51 a 151 MB según cuánto se usara, el Reproductor multimedia unos 158 MB y El Tiempo unos 50 MB.
+Depende de lo que estés haciendo. Medido en una PC con un Intel N95: la Calculadora BX usa de 7 a 20 MB, el Bloc BX de 3 a 18 MB, la Grabadora BX de 1 a 18 MB, Ejecutar BX de 2 a 15 MB, el Reloj BX de 1 a 17 MB, el Reproductor BX de 2 a 31 MB y el Tiempo BX de 5 a 32 MB. Los números más bajos son con el programa quieto o minimizado. Los más altos son mientras usás Ajustes, que bajan solos unos segundos después de salir de ahí. Con archivos grandes o grabando, pueden usar algo más. En la misma PC, los programas que vienen instalados en Windows usaban bastante más: la Calculadora unos 37 MB, el Bloc de notas unos 78 MB, la Grabadora de sonidos unos 53 MB, el Reloj de 51 a 151 MB según cuánto se usara, el Reproductor multimedia unos 158 MB y El Tiempo unos 50 MB.
 
 **¿Qué necesito para usarlos?**
 
